@@ -1,13 +1,9 @@
 # timevault
 
-`timevault` encrypts a file until a future drand randomness beacon is published.
-
-The vault requires both:
+`timevault` encrypts a file until a future drand randomness beacon is published. The vault requires both:
 
 - the drand beacon signature for the selected future round
-- the user password
-
-This matters because drand beacons are public. Once the round exists, anyone can fetch the signature and open the time-lock layer, so the plaintext is also protected with password-based authenticated encryption.
+- the user password (necessary because drand beacons are public; once the round finishes, anyone can open the timelock)
 
 ## Usage
 
